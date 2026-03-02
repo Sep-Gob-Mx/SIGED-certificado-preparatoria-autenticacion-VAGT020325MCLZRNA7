@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-VAGT020325MCLZRNA7
+VAGT020325MCLZRNA7
